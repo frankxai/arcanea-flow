@@ -32,7 +32,8 @@ an honest rung-1 statement and is worth more than a fake rung 4.
 The agent that produced the work may not be the one that signs it off. In practice:
 
 - If you wrote it, run the judge, do not reason as the judge.
-- If a subagent wrote it, you are the judge — and you must try to break it, not confirm it.
+- If a subagent on a **different provider** wrote it, you are the judge — and you must try to break
+  it, not confirm it. Same provider does not count; see the next point.
 - **Delegation is not independence.** A subagent on the same provider is the same maker in a
   different context, and its sign-off does not satisfy this section. On consequential build or loop
   output the checker must be a different provider; that is what `AGENTS.md` §5 and
