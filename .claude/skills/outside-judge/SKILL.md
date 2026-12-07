@@ -33,9 +33,12 @@ The agent that produced the work may not be the one that signs it off. In practi
 
 - If you wrote it, run the judge, do not reason as the judge.
 - If a subagent wrote it, you are the judge — and you must try to break it, not confirm it.
-- On anything irreversible or security-sensitive, spawn a fresh-context reviewer that never saw the
-  reasoning, and give it the diff only.
-
+- **Delegation is not independence.** A subagent on the same provider is the same maker in a
+  different context, and its sign-off does not satisfy this section. On consequential build or loop
+  output the checker must be a different provider; that is what `AGENTS.md` §5 and
+  `CROSS-MODEL-GATE.md` require, and the receipt names which provider checked it.
+- On anything irreversible or security-sensitive, give the reviewer the diff only, never the
+  reasoning, and prefer a provider that has not seen this work at all.
 ## Refutation default
 
 Start from "this is broken" and try to prove it. Concretely:

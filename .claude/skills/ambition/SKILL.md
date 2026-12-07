@@ -73,5 +73,7 @@ first: access, a data source, a machine, a schedule. Name that setup in the plan
 5. The rewritten prompt in one fenced block, ending with the outside judge and what counts as a pass.
 6. The highest rung you can finish right now, named in one line, then start.
 
-**Ambition raises the standard, not the permissions.** Spending money, deleting data, publishing and
-merging still go to Frank.
+**Ambition raises the standard, not the permissions.** Spending money, deleting data and
+publishing still go to Frank. Merging does not: `AGENTS.md` §5e grants an autonomous merge when its
+four conditions hold, and `skills/merge-steward/SKILL.md` is the procedure. Ambition raises how much
+you build, never what you may spend or delete.
